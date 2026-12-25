@@ -42,15 +42,16 @@
             SevenNum = new Button();
             EightNum = new Button();
             DivideBut = new Button();
-            button17 = new Button();
+            PlusMinusBut = new Button();
             ZeroNum = new Button();
-            button19 = new Button();
+            doubleNum = new Button();
             ResultBut = new Button();
             button3 = new Button();
             PlusBut = new Button();
             NineNum = new Button();
             thirdNum = new Button();
             NumBefore = new Label();
+            ThemeBut = new Button();
             tableLayoutPanel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -88,9 +89,9 @@
             tableLayoutPanel1.Controls.Add(SevenNum, 0, 3);
             tableLayoutPanel1.Controls.Add(EightNum, 1, 3);
             tableLayoutPanel1.Controls.Add(DivideBut, 3, 3);
-            tableLayoutPanel1.Controls.Add(button17, 0, 4);
+            tableLayoutPanel1.Controls.Add(PlusMinusBut, 0, 4);
             tableLayoutPanel1.Controls.Add(ZeroNum, 1, 4);
-            tableLayoutPanel1.Controls.Add(button19, 2, 4);
+            tableLayoutPanel1.Controls.Add(doubleNum, 2, 4);
             tableLayoutPanel1.Controls.Add(ResultBut, 3, 4);
             tableLayoutPanel1.Controls.Add(button3, 2, 0);
             tableLayoutPanel1.Controls.Add(PlusBut, 3, 0);
@@ -98,12 +99,13 @@
             tableLayoutPanel1.Controls.Add(thirdNum, 2, 1);
             tableLayoutPanel1.Location = new Point(12, 127);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
-            tableLayoutPanel1.RowCount = 5;
+            tableLayoutPanel1.RowCount = 6;
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
             tableLayoutPanel1.Size = new Size(443, 419);
             tableLayoutPanel1.TabIndex = 1;
             tableLayoutPanel1.Paint += tableLayoutPanel1_Paint;
@@ -112,7 +114,7 @@
             // 
             CE.Location = new Point(3, 3);
             CE.Name = "CE";
-            CE.Size = new Size(104, 76);
+            CE.Size = new Size(104, 73);
             CE.TabIndex = 0;
             CE.Text = "CE";
             CE.UseVisualStyleBackColor = true;
@@ -122,7 +124,7 @@
             // 
             C_button.Location = new Point(113, 3);
             C_button.Name = "C_button";
-            C_button.Size = new Size(104, 77);
+            C_button.Size = new Size(104, 73);
             C_button.TabIndex = 1;
             C_button.Text = "C";
             C_button.UseVisualStyleBackColor = true;
@@ -130,9 +132,9 @@
             // 
             // FirstNum
             // 
-            FirstNum.Location = new Point(3, 86);
+            FirstNum.Location = new Point(3, 82);
             FirstNum.Name = "FirstNum";
-            FirstNum.Size = new Size(104, 77);
+            FirstNum.Size = new Size(104, 73);
             FirstNum.TabIndex = 4;
             FirstNum.Text = "1";
             FirstNum.UseVisualStyleBackColor = true;
@@ -140,9 +142,9 @@
             // 
             // SecondBut
             // 
-            SecondBut.Location = new Point(113, 86);
+            SecondBut.Location = new Point(113, 82);
             SecondBut.Name = "SecondBut";
-            SecondBut.Size = new Size(104, 77);
+            SecondBut.Size = new Size(104, 73);
             SecondBut.TabIndex = 5;
             SecondBut.Text = "2";
             SecondBut.UseVisualStyleBackColor = true;
@@ -150,9 +152,9 @@
             // 
             // MinusBut
             // 
-            MinusBut.Location = new Point(333, 86);
+            MinusBut.Location = new Point(333, 82);
             MinusBut.Name = "MinusBut";
-            MinusBut.Size = new Size(107, 77);
+            MinusBut.Size = new Size(107, 73);
             MinusBut.TabIndex = 7;
             MinusBut.Text = "-";
             MinusBut.UseVisualStyleBackColor = true;
@@ -160,9 +162,9 @@
             // 
             // FourthNum
             // 
-            FourthNum.Location = new Point(3, 169);
+            FourthNum.Location = new Point(3, 161);
             FourthNum.Name = "FourthNum";
-            FourthNum.Size = new Size(104, 77);
+            FourthNum.Size = new Size(104, 73);
             FourthNum.TabIndex = 8;
             FourthNum.Text = "4";
             FourthNum.UseVisualStyleBackColor = true;
@@ -170,9 +172,9 @@
             // 
             // FifrthNum
             // 
-            FifrthNum.Location = new Point(113, 169);
+            FifrthNum.Location = new Point(113, 161);
             FifrthNum.Name = "FifrthNum";
-            FifrthNum.Size = new Size(104, 77);
+            FifrthNum.Size = new Size(104, 73);
             FifrthNum.TabIndex = 9;
             FifrthNum.Text = "5";
             FifrthNum.UseVisualStyleBackColor = true;
@@ -180,9 +182,9 @@
             // 
             // Sixnum
             // 
-            Sixnum.Location = new Point(223, 169);
+            Sixnum.Location = new Point(223, 161);
             Sixnum.Name = "Sixnum";
-            Sixnum.Size = new Size(104, 77);
+            Sixnum.Size = new Size(104, 73);
             Sixnum.TabIndex = 10;
             Sixnum.Text = "6";
             Sixnum.UseVisualStyleBackColor = true;
@@ -190,9 +192,9 @@
             // 
             // MultBut
             // 
-            MultBut.Location = new Point(333, 169);
+            MultBut.Location = new Point(333, 161);
             MultBut.Name = "MultBut";
-            MultBut.Size = new Size(107, 77);
+            MultBut.Size = new Size(107, 73);
             MultBut.TabIndex = 11;
             MultBut.Text = "*";
             MultBut.UseVisualStyleBackColor = true;
@@ -200,9 +202,9 @@
             // 
             // SevenNum
             // 
-            SevenNum.Location = new Point(3, 252);
+            SevenNum.Location = new Point(3, 240);
             SevenNum.Name = "SevenNum";
-            SevenNum.Size = new Size(104, 77);
+            SevenNum.Size = new Size(104, 73);
             SevenNum.TabIndex = 12;
             SevenNum.Text = "7";
             SevenNum.UseVisualStyleBackColor = true;
@@ -210,9 +212,9 @@
             // 
             // EightNum
             // 
-            EightNum.Location = new Point(113, 252);
+            EightNum.Location = new Point(113, 240);
             EightNum.Name = "EightNum";
-            EightNum.Size = new Size(104, 77);
+            EightNum.Size = new Size(104, 73);
             EightNum.TabIndex = 13;
             EightNum.Text = "8";
             EightNum.UseVisualStyleBackColor = true;
@@ -220,47 +222,49 @@
             // 
             // DivideBut
             // 
-            DivideBut.Location = new Point(333, 252);
+            DivideBut.Location = new Point(333, 240);
             DivideBut.Name = "DivideBut";
-            DivideBut.Size = new Size(107, 77);
+            DivideBut.Size = new Size(107, 73);
             DivideBut.TabIndex = 15;
             DivideBut.Text = "/";
             DivideBut.UseVisualStyleBackColor = true;
             DivideBut.Click += OperationButton_Click;
             // 
-            // button17
+            // PlusMinusBut
             // 
-            button17.Location = new Point(3, 335);
-            button17.Name = "button17";
-            button17.Size = new Size(104, 81);
-            button17.TabIndex = 16;
-            button17.Text = "button17";
-            button17.UseVisualStyleBackColor = true;
+            PlusMinusBut.Location = new Point(3, 319);
+            PlusMinusBut.Name = "PlusMinusBut";
+            PlusMinusBut.Size = new Size(104, 73);
+            PlusMinusBut.TabIndex = 16;
+            PlusMinusBut.Text = "+-";
+            PlusMinusBut.UseVisualStyleBackColor = true;
+            PlusMinusBut.Click += PlusMinusBut_Click;
             // 
             // ZeroNum
             // 
-            ZeroNum.Location = new Point(113, 335);
+            ZeroNum.Location = new Point(113, 319);
             ZeroNum.Name = "ZeroNum";
-            ZeroNum.Size = new Size(104, 81);
+            ZeroNum.Size = new Size(104, 73);
             ZeroNum.TabIndex = 17;
             ZeroNum.Text = "0";
             ZeroNum.UseVisualStyleBackColor = true;
             ZeroNum.Click += DigitButton_Clibk;
             // 
-            // button19
+            // doubleNum
             // 
-            button19.Location = new Point(223, 335);
-            button19.Name = "button19";
-            button19.Size = new Size(104, 81);
-            button19.TabIndex = 18;
-            button19.Text = "button19";
-            button19.UseVisualStyleBackColor = true;
+            doubleNum.Location = new Point(223, 319);
+            doubleNum.Name = "doubleNum";
+            doubleNum.Size = new Size(104, 73);
+            doubleNum.TabIndex = 18;
+            doubleNum.Text = ",";
+            doubleNum.UseVisualStyleBackColor = true;
+            doubleNum.Click += doubleNum_Click;
             // 
             // ResultBut
             // 
-            ResultBut.Location = new Point(333, 335);
+            ResultBut.Location = new Point(333, 319);
             ResultBut.Name = "ResultBut";
-            ResultBut.Size = new Size(107, 81);
+            ResultBut.Size = new Size(107, 73);
             ResultBut.TabIndex = 19;
             ResultBut.Text = "=";
             ResultBut.UseVisualStyleBackColor = true;
@@ -270,16 +274,17 @@
             // 
             button3.Location = new Point(223, 3);
             button3.Name = "button3";
-            button3.Size = new Size(104, 77);
+            button3.Size = new Size(104, 73);
             button3.TabIndex = 2;
-            button3.Text = "button3";
+            button3.Text = "x²";
             button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
             // 
             // PlusBut
             // 
             PlusBut.Location = new Point(333, 3);
             PlusBut.Name = "PlusBut";
-            PlusBut.Size = new Size(107, 76);
+            PlusBut.Size = new Size(107, 73);
             PlusBut.TabIndex = 3;
             PlusBut.Text = "+";
             PlusBut.UseVisualStyleBackColor = true;
@@ -287,9 +292,9 @@
             // 
             // NineNum
             // 
-            NineNum.Location = new Point(223, 252);
+            NineNum.Location = new Point(223, 240);
             NineNum.Name = "NineNum";
-            NineNum.Size = new Size(104, 77);
+            NineNum.Size = new Size(104, 73);
             NineNum.TabIndex = 14;
             NineNum.Text = "9";
             NineNum.UseVisualStyleBackColor = true;
@@ -297,9 +302,9 @@
             // 
             // thirdNum
             // 
-            thirdNum.Location = new Point(223, 86);
+            thirdNum.Location = new Point(223, 82);
             thirdNum.Name = "thirdNum";
-            thirdNum.Size = new Size(104, 77);
+            thirdNum.Size = new Size(104, 73);
             thirdNum.TabIndex = 6;
             thirdNum.Text = "3";
             thirdNum.UseVisualStyleBackColor = true;
@@ -312,12 +317,23 @@
             NumBefore.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 204);
             NumBefore.ForeColor = SystemColors.AppWorkspace;
             NumBefore.ImageAlign = ContentAlignment.BottomRight;
-            NumBefore.Location = new Point(15, 20);
+            NumBefore.Location = new Point(108, 20);
             NumBefore.Name = "NumBefore";
-            NumBefore.Size = new Size(437, 23);
+            NumBefore.Size = new Size(344, 23);
             NumBefore.TabIndex = 2;
             NumBefore.TextAlign = ContentAlignment.MiddleRight;
             NumBefore.Click += NumBefore_Click;
+            // 
+            // ThemeBut
+            // 
+            ThemeBut.BackgroundImage = Properties.Resources.c8c8c1d26afcbb02dde685a2634b1d7e;
+            ThemeBut.BackgroundImageLayout = ImageLayout.Zoom;
+            ThemeBut.Location = new Point(-2, -1);
+            ThemeBut.Name = "ThemeBut";
+            ThemeBut.Size = new Size(57, 51);
+            ThemeBut.TabIndex = 20;
+            ThemeBut.UseVisualStyleBackColor = true;
+            ThemeBut.Click += ThemeBut_Click;
             // 
             // Form1
             // 
@@ -327,6 +343,7 @@
             Controls.Add(NumBefore);
             Controls.Add(tableLayoutPanel1);
             Controls.Add(textBox1);
+            Controls.Add(ThemeBut);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load_1;
@@ -351,14 +368,15 @@
         private Button SevenNum;
         private Button EightNum;
         private Button DivideBut;
-        private Button button17;
+        private Button PlusMinusBut;
         private Button ZeroNum;
-        private Button button19;
+        private Button doubleNum;
         private Button ResultBut;
         private Button button3;
         private Button PlusBut;
         private Button NineNum;
         private Button thirdNum;
         private Label NumBefore;
+        private Button ThemeBut;
     }
 }
